@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="CV of Daniel Bakajsa, IT student and web developer">
+<title>Daniel Bakajsa – CV</title>
+<style>
+* { box-sizing: border-box; }
+html { background: #fff; -webkit-text-size-adjust: 100%; }
+html.modal-open { overflow: hidden; }
+body { margin: 0 auto; max-width: 56rem; padding: 3rem 1.25rem 4rem; font: 1rem/1.5 Arial, Helvetica, sans-serif; color: #000; }
+a { color: inherit; }
+h1 { font-size: 2rem; line-height: 1.15; margin: 0 0 .25rem; }
+.role { font-size: 1.125rem; margin: 0 0 .4rem; }
+.contact { font-size: .9rem; margin: 0 0 .9rem; overflow-wrap: anywhere; }
+.profile { margin: 0; padding-bottom: 1rem; border-bottom: 2px solid #000; }
+.hint { margin: .75rem 0 0; font-size: .875rem; font-style: italic; }
+h2 { font-size: 1rem; text-transform: uppercase; letter-spacing: .07em; margin: 1.6rem 0 .6rem; padding-bottom: .2rem; border-bottom: 1px solid #000; }
+.item { margin: 0 -.5rem .5rem; padding: .3rem .5rem; }
+.head { display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; }
+h3 { font-size: 1.05rem; line-height: 1.35; margin: 0; }
+h3 button { all: unset; cursor: pointer; text-decoration: underline dotted; text-underline-offset: .2em; }
+h3 button:focus-visible { outline: 2px solid #000; outline-offset: 3px; }
+.clickable { cursor: pointer; transition: background 120ms ease; }
+.clickable:hover { background: #f2f2f2; }
+.date { font-size: .875rem; white-space: nowrap; }
+.sub { font-style: italic; margin: 0; }
+ul { margin: .2rem 0 0; padding-left: 1.2rem; }
+dl { display: grid; grid-template-columns: 9rem 1fr; gap: .25rem 1rem; margin: 0; }
+dt { font-weight: bold; } dd { margin: 0; }
+.plain { margin: 0; }
+dialog { width: min(40rem, 100% - 2rem); max-height: 85vh; margin: auto; padding: 1.5rem; border: 2px solid #000; background: #fff; color: #000; overflow: auto; }
+dialog::backdrop { background: rgba(0,0,0,.55); }
+dialog h3 { font-size: 1.25rem; padding-right: 5rem; }
+dialog p { margin: .75rem 0 0; }
+dialog li { margin-bottom: .45rem; }
+dialog ul { margin-top: .75rem; }
+dialog .when { margin-top: .25rem; font-style: italic; }
+.close { position: absolute; top: .9rem; right: .9rem; padding: .3rem .75rem; border: 1px solid #000; background: #fff; color: #000; font: inherit; font-size: .875rem; cursor: pointer; }
+.close:hover, .links a:hover { background: #000; color: #fff; }
+dialog .links a { display: inline-block; margin: .25rem .5rem 0 0; padding: .3rem .75rem; border: 1px solid #000; font-weight: bold; text-decoration: none; }
+@media (max-width: 36rem) {
+  body { padding-top: 1.5rem; }
+  .head { flex-direction: column; gap: 0; }
+  dl { grid-template-columns: 1fr; gap: 0; }
+  dd { margin-bottom: .5rem; }
+}
+@page { size: A4; margin: 13mm 15mm; }
+@media print {
+  body { max-width: none; padding: 0; font-size: 10pt; line-height: 1.34; }
+  .hint, .links, dialog { display: none; }
+  h1 { font-size: 21pt; } .role { font-size: 11.5pt; } .contact { font-size: 9.3pt; margin-bottom: 6pt; }
+  .profile { padding-bottom: 7pt; }
+  h2 { font-size: 11pt; margin: 9pt 0 4pt; padding-bottom: 2pt; break-after: avoid; }
+  .item { margin: 0 0 5pt; padding: 0; break-inside: avoid; }
+  .head { flex-direction: row; gap: 12pt; }
+  h3 { font-size: 10.5pt; } h3 button { text-decoration: none; }
+  .date { font-size: 9pt; }
+  ul { margin-top: 2pt; padding-left: 14pt; }
+  dl { grid-template-columns: 36mm 1fr; gap: 2pt 8pt; } dd { margin: 0; }
+}
+.print-only { display: none; }
+@media print { li.print-only { display: list-item; } }
+</style>
+</head>
+<body>
+<h1>Bc. Daniel Bakajsa</h1>
+<p class="role">IT student (Master's level) | Web development, IT support, automation</p>
+<p class="contact"><a href="mailto:danielbakajsa21@gmail.com">danielbakajsa21@gmail.com</a> | <!--phone-->Bratislava, Slovakia</p>
+<p class="profile">First-year Master's student at FEI STU Bratislava with a Bachelor's degree in Information and Communication Technologies. I have worked in IT support for an insurance company since 2024, where I also write Python scripts, and I build web applications connected to REST APIs. I am looking for a part-time student role where I can apply this to automation, data and AI tools in a banking environment.</p>
+<p class="hint">Click a job or project to see more details.</p>
+
+<h2>Skills</h2>
+<dl>
+<dt>Automation</dt><dd>Python (basics): scripts for internal tasks, such as creating documents</dd>
+<dt>Programming</dt><dd>JavaScript and TypeScript (advanced), React (intermediate), PHP (project experience)</dd>
+<dt>Data and APIs</dt><dd>REST API integration, JSON, MySQL (project experience), Firebase Realtime Database</dd>
+<dt>Web</dt><dd>Angular, HTML, CSS / SCSS (advanced)</dd>
+<dt>Tools</dt><dd>ServiceNow, Git, GitLab and GitHub (merge requests and pull requests)</dd>
+<dt>Languages</dt><dd>Slovak (native), English (B2)</dd>
+</dl>
+
+<h2>Work experience</h2>
+<article class="item">
+<div class="head"><h3>IT Support, Medior level (started as Junior)</h3><span class="date">Sep 2024 – present</span></div>
+<p class="sub">itaps s.r.o., assigned to the client NN Životná poisťovňa (life insurance), Bratislava</p>
+<ul>
+<li>Handle support tickets in ServiceNow and manage user accounts</li>
+<li>Wrote Python scripts for internal use, including one that automates creating documents</li>
+<li>Moved up from Junior to Medior level while working part-time alongside my studies</li>
+</ul>
+<template>
+<p>IT support for a client in the financial sector, part-time alongside my university studies.</p>
+<ul>
+<li>Support tickets in ServiceNow</li>
+<li>User account management</li>
+<li>Python scripts for internal use, for example a script that automates creating documents</li>
+</ul>
+<p>The scripts are internal to the workplace, so the code is not public. I am happy to explain how they work in an interview.</p>
+</template>
+</article>
+
+<h2>Projects</h2>
+<article class="item">
+<div class="head"><h3>Virtual Teleport – browser-based video conferencing (Bachelor's thesis)</h3><span class="date">2025 – 2026</span></div>
+<ul>
+<li>Designed and built a web application with React, WebRTC and Firebase that runs without installation</li>
+<li>Measured round-trip time, video delay and jitter on 2 and 4 devices over cable, Wi-Fi and LTE</li>
+<li>Presented the results in a paper and a poster for the Redžúr 2026 conference</li>
+<li class="print-only"><a href="https://hstxr5vh95-code.github.io/videokonferencie-web/">Live demo</a> | <a href="https://github.com/hstxr5vh95-code/videokonferencie-web">Source code</a></li>
+</ul>
+<template>
+<p>Design and implementation of a web application for hybrid communication at the Institute of Multimedia Information and Communication Technologies, FEI STU (supervisor: prof. Ing. Gregor Rozinaj, PhD.).</p>
+<ul>
+<li>Peer-to-peer video, audio and screen sharing over WebRTC; signalling and room state in Firebase Realtime Database</li>
+<li>Synchronised PDF/PPTX presentation: participants follow the presenter or browse on their own, and the host controls access</li>
+<li>Floating video windows that can be moved, resized and placed on a second monitor</li>
+<li>Tests on 2 and 4 devices, with measurements of round-trip time, video delay and jitter</li>
+</ul>
+<p class="links"><a href="https://hstxr5vh95-code.github.io/videokonferencie-web/" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/hstxr5vh95-code/videokonferencie-web" target="_blank" rel="noopener">Source code</a></p>
+</template>
+</article>
+<article class="item">
+<div class="head"><h3>Zvieratko – portal for pet adverts and animal shelters</h3><span class="date">Aug 2025 – present</span></div>
+<ul>
+<li>Frontend developer in a team; production portal in Angular and TypeScript</li>
+<li>Connected adverts, registration, profiles and shelters to a Spring Boot REST API (JWT)</li>
+<li>Displayed image reports from Google Cloud Vision (AI image analysis) in the application</li>
+<li class="print-only"><a href="https://zvieratko.com">zvieratko.com</a></li>
+</ul>
+<template>
+<p>Slovak portal for pet adverts and animal shelters. I am a frontend developer in the team. We work in GitLab with branches and merge requests.</p>
+<ul>
+<li>Complete redesign based on Figma: home page, dashboard with filters, advert detail with a gallery, user and shelter profiles, messages</li>
+<li>Registration with legal documents and GDPR, password strength indicator, shared form fields, mobile version</li>
+<li>Creating, editing and deleting adverts including photos; shelter opening hours and profile</li>
+<li>Displaying reports from Google Cloud Vision, chat and mobile fixes</li>
+</ul>
+<p class="links"><a href="https://zvieratko.com" target="_blank" rel="noopener">Visit zvieratko.com</a></p>
+</template>
+</article>
+<article class="item">
+<div class="head"><h3>Website with an admin panel for a fishing association</h3><span class="date">Aug – Sep 2026</span></div>
+<ul>
+<li>CakePHP 5 and MySQL website; admin panel for managing pages, news, events and galleries</li>
+</ul>
+<template>
+<p>Website for the fishing association MO SRZ Medzilaborce with its own admin interface. We worked with GitHub branches and pull requests.</p>
+<ul>
+<li>Contact page and an activities page with an event calendar</li>
+<li>Public pages adapted for phones and tablets, news detail in a pop-up window, gallery pagination</li>
+<li>Changes to admin forms and management of main and partner logos</li>
+</ul>
+<p class="links"><a href="https://rsite.great-site.net/" target="_blank" rel="noopener">Live demo</a></p>
+</template>
+</article>
+
+<h2>Education</h2>
+<div class="item">
+<div class="head"><h3>Slovak University of Technology in Bratislava</h3><span class="date">2023 – present</span></div>
+<p class="sub">Faculty of Electrical Engineering and Information Technology (FEI STU)</p>
+<ul>
+<li>Master's studies, 1st year (since 2026)</li>
+<li>Bachelor's degree (Bc.) in Information and Communication Technologies</li>
+</ul>
+</div>
+<div class="item">
+<div class="head"><h3>Gymnázium Snina (grammar school)</h3><span class="date">2017 – 2021</span></div>
+</div>
+
+<h2>Additional information</h2>
+<p class="plain">Successfully represented my school in mathematics competitions. Interests: chess, swimming, cycling, running, reading</p>
+
+<dialog aria-labelledby="dlg-title"></dialog>
+<script>
+const dlg = document.querySelector("dialog");
+dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
+dlg.addEventListener("close", () => document.documentElement.classList.remove("modal-open"));
+document.querySelectorAll("article.item").forEach((item) => {
+  const h3 = item.querySelector("h3");
+  const title = h3.textContent;
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.textContent = title;
+  btn.setAttribute("aria-haspopup", "dialog");
+  h3.replaceChildren(btn);
+  item.classList.add("clickable");
+  item.addEventListener("click", (e) => {
+    if (e.target.closest("a")) return;
+    const close = document.createElement("button");
+    close.type = "button"; close.className = "close"; close.textContent = "Close";
+    close.addEventListener("click", () => dlg.close());
+    const head = document.createElement("h3");
+    head.id = "dlg-title"; head.textContent = title;
+    const when = document.createElement("p");
+    when.className = "when"; when.textContent = item.querySelector(".date").textContent;
+    dlg.replaceChildren(close, head, when, item.querySelector("template").content.cloneNode(true));
+    document.documentElement.classList.add("modal-open");
+    dlg.showModal(); dlg.scrollTop = 0;
+  });
+});
+</script>
+</body>
+</html>
