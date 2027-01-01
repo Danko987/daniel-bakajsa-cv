@@ -49,7 +49,7 @@ dialog .links a { display: inline-block; margin: .25rem .5rem 0 0; padding: .3re
 }
 @page { size: A4; margin: 13mm 15mm; }
 @media print {
-  body { max-width: none; padding: 0; font-size: 10pt; line-height: 1.34; }
+  body { max-width: none; padding: 0; font-size: 10pt; line-height: 1.31; }
   .hint, .links, dialog { display: none; }
   h1 { font-size: 21pt; } .role { font-size: 11.5pt; } .contact { font-size: 9.3pt; margin-bottom: 6pt; }
   .profile { padding-bottom: 7pt; }
@@ -69,17 +69,18 @@ dialog .links a { display: inline-block; margin: .25rem .5rem 0 0; padding: .3re
 <h1>Bc. Daniel Bakajsa</h1>
 <p class="role">IT student (Master's level) | Web development, IT support, automation</p>
 <p class="contact"><a href="mailto:danielbakajsa21@gmail.com">danielbakajsa21@gmail.com</a> | <!--phone-->Bratislava, Slovakia | <a href="https://github.com/Danko987">GitHub</a></p>
-<p class="profile">First-year Master's student at FEI STU Bratislava with a Bachelor's degree in Information and Communication Technologies. I have worked in IT support for an insurance company since 2024, where I also write Python scripts, and I build web applications connected to REST APIs. I am looking for a part-time student role where I can apply this to automation, data and AI tools in a banking environment.</p>
+<p class="profile">First-year Master's student at FEI STU Bratislava with a Bachelor's degree in Information and Communication Technologies. I have worked in IT support for an insurance company since 2024, where I wrote a Python script that my colleagues use to process scanned documents. I also build web applications connected to REST APIs. I am looking for a part-time role (20 hours a week) in automation, data and AI tools.</p>
 <p class="hint">Click a job or project to see more details.</p>
 
 <h2>Skills</h2>
 <dl>
-<dt>Automation</dt><dd>Python (basics): scripts for internal tasks, such as creating documents</dd>
+<dt>Automation</dt><dd>Python (basics): reading, renaming and sorting documents automatically</dd>
+<dt>AI tools</dt><dd>Copilot (at work: Excel, presentations, coding), Claude Code and Gemini (personal use)</dd>
 <dt>Programming</dt><dd>JavaScript and TypeScript (advanced), React (intermediate), PHP (project experience)</dd>
-<dt>Data and APIs</dt><dd>REST API integration, JSON, MySQL (project experience), Firebase Realtime Database</dd>
+<dt>Data and APIs</dt><dd>REST API integration, JSON, Firebase Realtime Database</dd>
 <dt>Web</dt><dd>Angular, HTML, CSS / SCSS (advanced)</dd>
-<dt>Tools</dt><dd>ServiceNow, Git, GitLab and GitHub (merge requests and pull requests)</dd>
-<dt>Languages</dt><dd>Slovak (native), English (B2)</dd>
+<dt>Tools</dt><dd>Excel, ServiceNow, Active Directory (basics), Git, GitLab, GitHub</dd>
+<dt>Languages</dt><dd>Slovak (native), English (B2, school-leaving exam)</dd>
 </dl>
 
 <h2>Work experience</h2>
@@ -87,18 +88,20 @@ dialog .links a { display: inline-block; margin: .25rem .5rem 0 0; padding: .3re
 <div class="head"><h3>IT Support, Medior level (started as Junior)</h3><span class="date">Sep 2024 – present</span></div>
 <p class="sub">itaps s.r.o., assigned to the client NN Životná poisťovňa (life insurance), Bratislava</p>
 <ul>
-<li>Handle support tickets in ServiceNow and manage user accounts</li>
-<li>Wrote Python scripts for internal use, including one that automates creating documents</li>
+<li>Wrote a Python script that reads scanned documents, finds details such as the name, then renames and sorts the files; colleagues use it instead of opening and renaming each file by hand</li>
+<li>Support NN employees at branches across Slovakia; around 20 ServiceNow tickets a week</li>
+<li>Manage user accounts, including password resets in Active Directory</li>
 <li>Moved up from Junior to Medior level while working part-time alongside my studies</li>
 </ul>
 <template>
 <p>IT support for a client in the financial sector, part-time alongside my university studies.</p>
 <ul>
-<li>Support tickets in ServiceNow</li>
-<li>User account management</li>
-<li>Python scripts for internal use, for example a script that automates creating documents</li>
+<li>Support for NN employees at branches across Slovakia, around 20 ServiceNow tickets a week</li>
+<li>User account management, including password resets in Active Directory</li>
+<li>Python script for scanned documents: files go into an input folder, the script reads each one, finds details such as the name, and saves it renamed and sorted in an output folder. Colleagues no longer open and rename the files by hand.</li>
+<li>Copilot for work in Excel, presentations and coding</li>
 </ul>
-<p>The scripts are internal to the workplace, so the code is not public. I am happy to explain how they work in an interview.</p>
+<p>The script is internal to the workplace, so the code is not public. I am happy to explain how it works in an interview.</p>
 </template>
 </article>
 
@@ -144,10 +147,10 @@ dialog .links a { display: inline-block; margin: .25rem .5rem 0 0; padding: .3re
 <article class="item">
 <div class="head"><h3>Website with an admin panel for a fishing association</h3><span class="date">Aug – Sep 2026</span></div>
 <ul>
-<li>CakePHP 5 and MySQL website; admin panel for managing pages, news, events and galleries</li>
+<li>Team project in CakePHP; I worked on the contact page, event calendar, mobile version and admin forms</li>
 </ul>
 <template>
-<p>Website for the fishing association MO SRZ Medzilaborce with its own admin interface. We worked with GitHub branches and pull requests.</p>
+<p>Team project: a website for the fishing association MO SRZ Medzilaborce with its own admin interface. We worked with GitHub branches and pull requests. My part:</p>
 <ul>
 <li>Contact page and an activities page with an event calendar</li>
 <li>Public pages adapted for phones and tablets, news detail in a pop-up window, gallery pagination</li>
@@ -159,11 +162,12 @@ dialog .links a { display: inline-block; margin: .25rem .5rem 0 0; padding: .3re
 
 <h2>Education</h2>
 <div class="item">
-<div class="head"><h3>Slovak University of Technology in Bratislava</h3><span class="date">2023 – present</span></div>
-<p class="sub">Faculty of Electrical Engineering and Information Technology (FEI STU)</p>
+<div class="head"><h3>Slovak University of Technology in Bratislava (STU)</h3><span class="date">2021 – present</span></div>
+<p class="sub">Faculty of Electrical Engineering and Information Technology (FEI), since 2023</p>
 <ul>
 <li>Master's studies, 1st year (since 2026)</li>
 <li>Bachelor's degree (Bc.) in Information and Communication Technologies</li>
+<li>2021 – 2023: Faculty of Informatics and Information Technologies (FIIT), then transferred to FEI</li>
 </ul>
 </div>
 <div class="item">
@@ -171,7 +175,7 @@ dialog .links a { display: inline-block; margin: .25rem .5rem 0 0; padding: .3re
 </div>
 
 <h2>Additional information</h2>
-<p class="plain">Successfully represented my school in mathematics competitions. Interests: chess, swimming, cycling, running, reading</p>
+<p class="plain">Represented my school in mathematics competitions. Interests: chess, swimming, cycling, running, reading</p>
 
 <dialog aria-labelledby="dlg-title"></dialog>
 <script>
